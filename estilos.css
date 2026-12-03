@@ -4,24 +4,28 @@
   padding: 0;
 }
 
+img {
+  max-width: 100%;
+}
+
 .menu_superior {
   display: flex;
-  align-items: center;      
-  background-color: #facfaa;  
-  padding: 15px 40px;         
-  gap: 60px;  
-  border-color: black;                
+  align-items: center;
+  background-color: #facfaa;
+  padding: 15px 40px;
+  gap: 60px;
+  border-color: black;
 }
 
 .logo img {
-  height: 45px;               
-  width: auto;                
+  height: 45px;
+  width: auto;
   display: block;
 }
 
 .superior_links {
-  display: flex;              
-  gap: 35px;                 
+  display: flex;
+  gap: 35px;
 }
 
 .superior_links a {
@@ -43,7 +47,7 @@
   background-size: cover;
 }
 
-.contenedor_receta h1{
+.contenedor_receta h1 {
   font-weight: normal;
 }
 
@@ -81,7 +85,7 @@
   display: block;
 }
 
-.nuevo_menu{
+.nuevo_menu {
   display: flex;
   gap: 36px;
   padding-left: 50px;
@@ -90,9 +94,9 @@
   border-bottom: 1px solid black;
 }
 
-.negrita{
+.negrita {
   font-weight: bold;
-  display:flex;
+  display: flex;
   gap: 36px;
 }
 
@@ -161,7 +165,7 @@
 
 .miss_email {
   position: relative;
-  display: inline-flex; 
+  display: inline-flex;
   align-items: stretch;
   border: 1px solid rgba(255, 255, 255, 0.45);
   border-radius: 999px;
@@ -170,13 +174,13 @@
 }
 
 .miss_email input {
-  box-sizing: content-box; 
-  width: 20ch; 
+  box-sizing: content-box;
+  width: 20ch;
   font-size: 15px;
   background: transparent;
   border: none;
   outline: none;
-  padding: 14px 125px 14px 22px; 
+  padding: 14px 125px 14px 22px;
   color: #111;
 }
 
@@ -217,7 +221,7 @@
 }
 
 .tarjeta_popular {
-  width: calc(50% - 15px); 
+  width: calc(50% - 15px);
   background-color: #f3eae6;
   padding: 25px;
 }
@@ -228,7 +232,6 @@
   object-fit: cover;
   margin-bottom: 20px;
   display: block;
-  object-fit: cover; 
 }
 
 .tarjeta_popular .etiqueta {
@@ -243,24 +246,24 @@
 
 .john_doe {
   display: flex;
-  align-items: center;          
-  background-color: #dec0ac;    
+  align-items: center;
+  background-color: #dec0ac;
   border-top: 1px solid black;
   border-bottom: 1px solid black;
   padding: 60px 10%;
-  gap: 80px;                    
+  gap: 80px;
 }
 
 .john_doe img {
-  height: 15lh;                 
-  aspect-ratio: 1 / 1;          
-  border-radius: 50%;           
+  height: 15lh;
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
   object-fit: cover;
-  flex-shrink: 0;               
+  flex-shrink: 0;
 }
 
 .john_texto {
-  max-width: 600px;             
+  max-width: 600px;
 }
 
 .john_texto .etiqueta {
@@ -275,9 +278,9 @@
 }
 
 .john_texto p {
-  display: block; 
+  display: block;
   color: #111;
-  font-size: 16px ;
+  font-size: 16px;
   line-height: 1.5;
   opacity: 1;
   visibility: visible;
@@ -337,3 +340,107 @@
 .footer_redes a:hover {
   background-color: #b88a70;
 }
+
+@media (max-width: 900px) {
+  .menu_superior {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 15px 20px;
+  }
+
+  .superior_links {
+    flex-wrap: wrap;
+    gap: 10px 22px;
+  }
+
+  .contenedor_receta {
+    padding: 60px 8%;
+  }
+
+  .nuevo_menu {
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px;
+  }
+
+  .negrita {
+    flex-wrap: wrap;
+    gap: 10px 24px;
+  }
+
+  .seccion_latest,
+  .seccion_popular {
+    padding: 35px 20px;
+  }
+
+  .contenedor_tarjetas {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .tarjeta img {
+    height: 240px;
+  }
+
+  .miss_recipe {
+    width: 90%;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 25px;
+    padding: 35px 25px;
+    border-radius: 28px;
+  }
+
+  .miss_texto {
+    max-width: none;
+  }
+
+  .miss_texto h2 {
+    font-size: 26px;
+  }
+
+  .miss_email {
+    display: flex;
+    width: 100%;
+  }
+
+  .miss_email input {
+    box-sizing: border-box;
+    width: 100%;
+  }
+
+  .contenedor_popular {
+    flex-direction: column;
+    gap: 25px;
+  }
+
+  .tarjeta_popular {
+    width: 100%;
+  }
+
+  .john_doe {
+    flex-direction: column;
+    text-align: center;
+    padding: 40px 20px;
+    gap: 30px;
+  }
+
+  .john_doe img {
+    height: auto;
+    width: 200px;
+  }
+
+  .footer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 30px;
+    padding: 40px 20px;
+  }
+
+  .footer_links {
+    flex-wrap: wrap;
+    gap: 10px 22px;
+  }
+}
+
